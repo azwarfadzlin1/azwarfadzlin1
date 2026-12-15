@@ -1,98 +1,29 @@
-<div align="center">
+# Hi, I'm Azwar Fadzlin
 
-# Azwar Fadzlin
+I'm a Software Engineering graduate from Universiti Kebangsaan Malaysia (UKM) and an AWS Certified Cloud Practitioner. I'm currently a Product Development Intern at Fiuu, where I test payment and merchant onboarding flows, validate REST APIs with Postman, and run regression tests with Playwright.
 
-### I turn ambitious ideas into useful, well-crafted software.
+I'm open to graduate and junior software engineering roles in Malaysia.
 
-Building at the intersection of intelligent systems, human-centered products, and practical engineering.
+[Portfolio](https://azwarfadzlin1.github.io)
 
-[![Portfolio](https://img.shields.io/badge/Portfolio-Visit-22c55e?style=for-the-badge&logo=googlechrome&logoColor=white)](https://azwarfadzlin1.github.io)
-[![GitHub](https://img.shields.io/badge/GitHub-Follow-181717?style=for-the-badge&logo=github)](https://github.com/azwarfadzlin1?tab=followers)
+## UniMove
 
-</div>
+I built UniMove as my final-year project to help university students track workouts and join campus fitness challenges. I connected the Android app, Wear OS companion, and web dashboard so workouts recorded on the watch can sync to the phone and administrators can see participation and challenge activity.
 
----
+| Project | What I built |
+| --- | --- |
+| [Android app](https://github.com/azwarfadzlin1/UniMove) | Live GPS workout tracking, campus challenges, and leaderboards using Kotlin, Jetpack Compose, and Firebase. |
+| [Wear OS companion](https://github.com/azwarfadzlin1/UniMove_Wearable) | Phone-free workout tracking with completed sessions synced to the Android app through the Wear OS Data Layer. |
+| [Web dashboard](https://github.com/azwarfadzlin1/Admin-Dashboard) | A Node.js and Firebase dashboard for administrators to review student participation and challenge results. |
 
-## Featured work
+## Tools I use
 
-<table>
-<tr>
-<td width="50%" valign="top">
+Kotlin · Jetpack Compose · Firebase · JavaScript · React · Next.js · Tailwind CSS · Node.js · Python · Postman · Playwright
 
-### [UniMove](https://github.com/azwarfadzlin1/UniMove)
-
-A native campus fitness platform combining live GPS workouts, challenges, leaderboards, social activity, nutrition, and wearable synchronization.
-
-<code>Kotlin</code> <code>Jetpack Compose</code> <code>Firebase</code>
-
-</td>
-<td width="50%" valign="top">
-
-### [UniMove Wearable](https://github.com/azwarfadzlin1/UniMove_Wearable)
-
-A focused Wear OS companion for phone-free workout tracking and resilient synchronization with the UniMove Android application.
-
-<code>Wear OS</code> <code>Health Services</code> <code>Data Layer</code>
-
-</td>
-</tr>
-<tr>
-<td width="50%" valign="top">
-
-### [UniMove Admin](https://github.com/azwarfadzlin1/Admin-Dashboard)
-
-A secure programme-level dashboard for understanding student fitness participation, challenge performance, and campus activity trends.
-
-<code>Node.js</code> <code>Firebase</code> <code>Analytics</code>
-
-</td>
-<td width="50%" valign="top">
-
-### [Portfolio](https://azwarfadzlin1.github.io)
-
-My public home for selected projects, experiments, and the thinking behind what I build.
-
-<code>Web</code> <code>Product Design</code> <code>Open Source</code>
-
-</td>
-</tr>
-</table>
-
-## How I work
-
-- **Build for people.** Useful beats complicated.
-- **Own the details.** Good engineering and good design belong together.
-- **Keep learning.** Every project should sharpen the next one.
-- **Ship the work.** Ideas become valuable when they leave the notebook.
-
-## Current focus
-
-| | |
-|---|---|
-| **Exploring** | AI-assisted products · automation · wearable experiences |
-| **Improving** | Product engineering · interface craft · system design |
-| **Open to** | Collaborations with thoughtful builders |
-| **Based in** | Malaysia |
-
-## Toolbox
-
-<p><img src="https://skillicons.dev/icons?i=python,js,html,css,git,github,vscode&theme=dark" alt="Python, JavaScript, HTML, CSS, Git, GitHub and VS Code" /></p>
-
-## By the numbers
-
-<div align="center">
-  <img height="165" src="https://github-readme-stats.vercel.app/api?username=azwarfadzlin1&show_icons=true&hide_border=true&theme=github_dark&rank_icon=github" alt="Azwar's GitHub stats" />
-  <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=azwarfadzlin1&layout=compact&hide_border=true&theme=github_dark" alt="Azwar's most used languages" />
-</div>
-
-## Contribution trail
+## Contributions
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/azwarfadzlin1/azwarfadzlin1/output/github-snake-dark.svg" />
   <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/azwarfadzlin1/azwarfadzlin1/output/github-snake.svg" />
   <img alt="Animated contribution trail" src="https://raw.githubusercontent.com/azwarfadzlin1/azwarfadzlin1/output/github-snake.svg" />
 </picture>
-
----
-
-<div align="center"><sub>Curiosity in. Useful things out.</sub></div>
