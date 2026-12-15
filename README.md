@@ -8,25 +8,22 @@
   <a href="https://aws.amazon.com/certification/certified-cloud-practitioner/"><img alt="AWS Certified Cloud Practitioner" src="https://img.shields.io/badge/AWS-Certified_Cloud_Practitioner-FF9900?style=for-the-badge&amp;logo=amazonwebservices&amp;logoColor=black" /></a>
 </p>
 
-I'm a **Software Engineering graduate from UKM** and a **Product Development Intern at Fiuu**. I’ve tested payment and merchant onboarding flows end to end, validated REST APIs with Postman, and run regression tests with Playwright.
+I’m a **Software Engineering graduate from UKM**. I build Android apps and responsive web interfaces, and I’ve worked on payment and merchant onboarding flows as a **Product Development Intern at Fiuu**.
 
 **Open to graduate and junior software engineering roles in Malaysia.**
 
-## Featured project · UniMove
-
-I built UniMove for university students to track workouts and join campus fitness challenges. The hardest part was getting three platforms to work together. I implemented workout sync from Wear OS to Android and used Firebase to support participation reporting in the web dashboard.
+## What I can do
 
 <p align="center">
-  <img src="./assets/unimove-platforms.svg" width="960" alt="UniMove spans Wear OS, Android, and a web admin dashboard." />
+  <img src="./assets/engineering-workflow.svg" width="960" alt="Animated engineering workflow showing development, integration, and testing." />
 </p>
 
-| Platform | What I built |
+| | |
 | --- | --- |
-| ⌚ **[Wear OS companion](https://github.com/azwarfadzlin1/UniMove_Wearable)** | Records workouts without the phone and syncs completed sessions to Android through the Wear OS Data Layer. |
-| 📱 **[Android app](https://github.com/azwarfadzlin1/UniMove)** | Tracks workouts with live GPS and gives students campus challenges and leaderboards. Built with Kotlin, Jetpack Compose, and Firebase. |
-| 📊 **[Web dashboard](https://github.com/azwarfadzlin1/Admin-Dashboard)** | Gives programme administrators a view of participation and challenge results. Built with Node.js and Firebase. |
-
-**Project validation** · 16 use cases · 50 test scenarios · user acceptance testing with 10 students and 1 administrator
+| **Build Android apps** | Develop Kotlin and Jetpack Compose interfaces, work with GPS and Wear OS, and use Firebase for authentication and app data. |
+| **Build for the web** | Create responsive, reusable components with React, Next.js, and Tailwind CSS. Build Node.js dashboards that turn application data into reports. |
+| **Connect devices and services** | Integrate REST APIs and implement data sync between Android and Wear OS, including handling duplicate workout uploads. |
+| **Test end to end** | At Fiuu, I tested installment payment and merchant onboarding flows, investigated API responses with Postman, and ran Playwright regression tests. |
 
 ## Tech stack
 
