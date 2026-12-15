@@ -1,0 +1,48 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="304" viewBox="0 0 960 304" role="img" aria-labelledby="title desc">
+  <title id="title">Azwar Fadzlin</title>
+  <desc id="desc">Software Engineering graduate from UKM. A moving mint-green signal traces a route through a dark topographic grid.</desc>
+  <defs>
+    <linearGradient id="background" x2="1" y2="1" gradientUnits="objectBoundingBox">
+      <stop stop-color="#07131e"/>
+      <stop offset="1" stop-color="#102b35"/>
+    </linearGradient>
+    <radialGradient id="glow">
+      <stop stop-color="#45eacb" stop-opacity=".28"/>
+      <stop offset="1" stop-color="#45eacb" stop-opacity="0"/>
+    </radialGradient>
+    <pattern id="grid" width="28" height="28" patternUnits="userSpaceOnUse">
+      <path d="M28 0H0v28" fill="none" stroke="#8cdcc9" stroke-opacity=".11"/>
+    </pattern>
+    <clipPath id="frame"><rect width="960" height="304" rx="22"/></clipPath>
+    <style>
+      .comet { offset-path: path("M565 226C604 226 602 141 645 141S687 194 721 194 753 78 788 78 822 139 853 139 883 103 919 103"); animation: travel 8s ease-in-out infinite; }
+      @keyframes travel { 0%,12% { offset-distance: 0%; opacity: 0; } 22%,71% { opacity: 1; } 84%,100% { offset-distance: 100%; opacity: 0; } }
+      @media (prefers-reduced-motion: reduce) { .comet { display: none; } }
+    </style>
+  </defs>
+  <g clip-path="url(#frame)">
+    <rect width="960" height="304" fill="url(#background)"/>
+    <rect x="530" width="430" height="304" fill="url(#grid)"/>
+    <ellipse cx="810" cy="130" rx="270" ry="215" fill="url(#glow)"/>
+    <g fill="none" stroke="#79d9c4" stroke-opacity=".23" transform="translate(816 145) rotate(-18)">
+      <ellipse rx="52" ry="32"/><ellipse rx="78" ry="48"/><ellipse rx="104" ry="66"/>
+      <ellipse rx="130" ry="83"/><ellipse rx="156" ry="101"/><ellipse rx="182" ry="119"/>
+    </g>
+    <path d="M565 226C604 226 602 141 645 141S687 194 721 194 753 78 788 78 822 139 853 139 883 103 919 103" fill="none" stroke="#61f2d3" stroke-width="3" stroke-linecap="round"/>
+    <g fill="#102b35" stroke="#61f2d3" stroke-width="2">
+      <circle cx="565" cy="226" r="5"/><circle cx="645" cy="141" r="5"/>
+      <circle cx="721" cy="194" r="5"/><circle cx="788" cy="78" r="5"/>
+      <circle cx="853" cy="139" r="5"/><circle cx="919" cy="103" r="5"/>
+    </g>
+    <g class="comet"><circle r="13" fill="#66f8d7" opacity=".24"/><circle r="5" fill="#e5fffa"/></g>
+    <path d="M56 238H480" stroke="#326359"/>
+    <g font-family="system-ui, -apple-system, 'Segoe UI', sans-serif">
+      <text x="56" y="70" fill="#79f2d7" font-size="16" font-weight="700" letter-spacing="3">ANDROID · WEB · FINTECH</text>
+      <text x="54" y="151" fill="#f4fffd" font-size="64" font-weight="750" letter-spacing="-2">Azwar Fadzlin</text>
+      <text x="57" y="191" fill="#b8d8d5" font-size="23">Software Engineering graduate · UKM</text>
+      <circle cx="62" cy="263" r="4" fill="#79f2d7"/>
+      <text x="76" y="269" fill="#b8d8d5" font-size="16">Malaysia</text>
+    </g>
+  </g>
+  <rect x="1" y="1" width="958" height="302" rx="21" fill="none" stroke="#3a726c"/>
+</svg>

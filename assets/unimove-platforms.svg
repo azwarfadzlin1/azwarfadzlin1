@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="166" viewBox="0 0 960 166" role="img" aria-labelledby="title desc">
+  <title id="title">UniMove across watch, phone, and web</title>
+  <desc id="desc">Three illustrated parts of the project: workout capture on Wear OS, GPS tracking on Android, and participation insights on the web.</desc>
+  <defs>
+    <linearGradient id="panel" x2="1" y2="1">
+      <stop stop-color="#102532"/><stop offset="1" stop-color="#0b1823"/>
+    </linearGradient>
+  </defs>
+  <g fill="url(#panel)" stroke="#386765">
+    <rect x="1" y="1" width="305" height="164" rx="15"/><rect x="328" y="1" width="304" height="164" rx="15"/><rect x="654" y="1" width="305" height="164" rx="15"/>
+  </g>
+  <g fill="none" stroke="#7cf1d8" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M139 54h28v-9a5 5 0 0 0-5-5h-18a5 5 0 0 0-5 5zm0 39h28v9a5 5 0 0 1-5 5h-18a5 5 0 0 1-5-5z"/>
+    <rect x="132" y="53" width="42" height="42" rx="11"/><path d="M139 75h7l4-8 5 15 4-7h8"/>
+    <rect x="462" y="40" width="36" height="66" rx="8"/><path d="M475 46h10m-13 42 5-15 7 4 5-13"/><circle cx="489" cy="64" r="2"/>
+    <rect x="778" y="47" width="58" height="42" rx="5"/><path d="M806 90v9m-12 0h24m-26-20V69m14 10V61m14 18V65"/>
+  </g>
+  <g fill="#f4fffd" font-family="system-ui, -apple-system, 'Segoe UI', sans-serif" font-size="20" font-weight="650" text-anchor="middle">
+    <text x="153" y="133">Wear OS</text><text x="480" y="133">Android</text><text x="807" y="133">Admin dashboard</text>
+  </g>
+</svg>
